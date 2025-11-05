@@ -1,0 +1,5 @@
+{
+  "name": "Manajemen Alur Kerja",
+  "description": "Aplikasi untuk mengelola alur kerja penerimaan barang, produksi, dan persetujuan dengan pembagian tugas antara Admin, Produksi, dan Approval.",
+  "requestFramePermissions": []
+}
